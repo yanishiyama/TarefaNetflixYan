@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="MainActivity">
+
+    <ImageView
+        android:id="@+id/imgcapa"
+        android:layout_width="413dp"
+        android:layout_height="263dp"
+        android:src="@drawable/StarWarsFundo"
+        tools:layout_editor_absoluteX="-1dp"
+        tools:layout_editor_absoluteY="77dp" />
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="43dp"
+        android:layout_height="60dp"
+        app:layout_constraintEnd_toStartOf="@+id/txtSerie"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/txtMinhaLista"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Minha Lista"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/imgLogo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/txtFilmes"
+        app:layout_constraintTop_toTopOf="@id/imgLogo"
+        app:layout_constraintVertical_bias="0.439" />
+
+    <TextView
+        android:id="@+id/txtFilmes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Filmes"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/imgLogo"
+        app:layout_constraintEnd_toStartOf="@+id/txtMinhaLista"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/txtSerie"
+        app:layout_constraintTop_toTopOf="@id/imgLogo"
+        app:layout_constraintVertical_bias="0.439" />
+
+    <TextView
+        android:id="@+id/txtSerie"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Séries"
+        android:textColor="@color/white"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/imgLogo"
+        app:layout_constraintEnd_toStartOf="@+id/txtFilmes"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imgLogo"
+        app:layout_constraintTop_toTopOf="@id/imgLogo"
+        app:layout_constraintVertical_bias="0.439" />
+
+    <ImageView
+        android:id="@+id/imgnomefilme"
+        android:layout_width="250dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideLineHorizontalSegunda"
+        app:srcCompat="@drawable/StarWarsLogoCerto" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideLineHorizontalPrimeira"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.03"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideLineHorizontalSegunda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_begin="73dp" />
+
+    <TextView
+        android:id="@+id/txtAventura"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aventura"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toStartOf="@+id/txtAcao"
+        app:layout_constraintHorizontal_bias="0.411"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/txtAcao" />
+
+    <TextView
+        android:id="@+id/txtAcao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="60dp"
+        android:text="Ação"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toStartOf="@+id/txtFiccao"
+        app:layout_constraintTop_toBottomOf="@+id/imgnomefilme" />
+
+    <TextView
+        android:id="@+id/txtFiccao"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="24dp"
+        android:text="Ficção Cientifica"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/txtAcao" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidebaixoLogo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_end="534dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guidebaixoLogo1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.32" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_begin="43dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_end="43dp" />
+
+    <Button
+        android:id="@+id/btnAssistir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableLeft="@drawable/icassistir"
+        android:text="Assistir"
+        tools:layout_editor_absoluteX="141dp"
+        tools:layout_editor_absoluteY="264dp" />
+
+    <Button
+        android:id="@+id/btnMinhaLista"
+        android:layout_width="116dp"
+        android:layout_height="62dp"
+        android:backgroundTint="@android:color/transparent"
+        android:text="MINHA LISTA"
+        android:textSize="10sp"
+        app:icon="@drawable/plus_svgrepo_com"
+        app:iconGravity="top"
+        app:iconSize="15dp"
+        app:layout_constraintBottom_toBottomOf="@+id/btnAssistir"
+        app:layout_constraintEnd_toStartOf="@+id/btnAssistir"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/btnAssistir" />
+
+    <Button
+        android:id="@+id/btnDetalhes"
+        android:layout_width="116dp"
+        android:layout_height="62dp"
+        android:backgroundTint="@android:color/transparent"
+        android:text="DETALHES"
+        android:textSize="10sp"
+        app:icon="@drawable/info_circle_svgrepo_com"
+        app:iconGravity="top"
+        app:iconSize="15dp"
+        app:layout_constraintBottom_toBottomOf="@+id/btnAssistir"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/btnAssistir"
+        app:layout_constraintTop_toTopOf="@+id/btnAssistir" />
+
+    <ImageView
+        android:id="@+id/imgBrBad"
+        android:layout_width="85dp"
+        android:layout_height="56dp"
+        android:src="@drawable/bb"
+        app:layout_constraintBottom_toBottomOf="@+id/imgNey"
+        app:layout_constraintEnd_toStartOf="@+id/imgNey"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/imgNey"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageView
+        android:id="@+id/imgNey"
+        android:layout_width="85dp"
+        android:layout_height="56dp"
+        android:src="@drawable/Ney"
+        app:layout_constraintEnd_toStartOf="@+id/imgDemonSlayer"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imgBrBad"
+        tools:layout_editor_absoluteY="367dp" />
+
+    <ImageView
+        android:id="@+id/imgDemonSlayer"
+        android:layout_width="85dp"
+        android:layout_height="56dp"
+        android:src="@drawable/DS"
+        app:layout_constraintBottom_toBottomOf="@+id/imgNey"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imgNey"
+        app:layout_constraintTop_toTopOf="@+id/imgNey" />
+
+    <TextView
+        android:id="@+id/txtlancamentos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:text="Lançamentos"
+        tools:layout_editor_absoluteX="27dp"
+        tools:layout_editor_absoluteY="341dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="124dp"
+        android:text="Yan Ishiyama Santos"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgNey"
+        app:layout_constraintVertical_bias="0.0"
+        tools:layout_editor_absoluteX="139dp" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Netflix" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <!-- A colorPrimary - é a cor que principal do aplicativo.
+        É a cor que mais aparece na interface
+        No inicio, ela pode chamar ate atencao, mas como esta presente em muitos elementos,
+         acaba se tornando normal para o olhar do usuário
+         Ex: Toolbar, botoes, Flooating action, barra de progresso, caixa de texto etc.
+         -->
+        <item name="colorPrimary">@color/primaria</item>
+        <!-- A colorPrimaryVariant cor de variacao, normalmente mais escura e tem a funcao
+         de servir como apoio visual e dar contraste.
+         Ela usada principalmene em areas que precisam de variacao da cor principal.-->
+        <item name="colorPrimaryVariant">@color_primaria_variacao</item>
+        <item name="colorSecondary">@color/secundaria</item>
+
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+
+    <style name="Theme.Netflix" parent="Base.Theme.Netflix" />
+</resources>
